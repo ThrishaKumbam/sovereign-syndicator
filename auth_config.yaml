@@ -1,0 +1,10 @@
+credentials:
+  usernames:
+    thrisha:
+      name: Thrisha
+      password: $2b$12$45bj/qhnnGkUWeuGGI5QEuX04YH7meNCgWOEERBc0bduioVDYfMIS  # syndicator2025
+
+cookie:
+  name: sovereign_syndicator_cookie
+  key: sovereign_secret_key_change_in_prod
+  expiry_days: 1
