@@ -7,8 +7,8 @@ A final semester Master's project demonstrating a multi-agent system powered by 
 
 > **⚠️ DEFAULT LOGIN CREDENTIALS**
 > To access the Streamlit Dashboard at `http://localhost:8501`, use the following:
-> - **Username**: `thrisha`
-> - **Password**: `syndicator2025`
+> - **Username**: `[Your own username]`
+> - **Password**: `[Password]`
 
 ---
 
